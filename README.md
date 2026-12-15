@@ -6,6 +6,12 @@ branches.**
 [![Lean and provenance](https://github.com/tmccoy678/riemann-green-spiral/actions/workflows/ci.yml/badge.svg)](https://github.com/tmccoy678/riemann-green-spiral/actions/workflows/ci.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24413531.svg)](https://doi.org/10.5281/zenodo.24413531)
 
+The [exact semantic grammar](SEMANTIC-GRAMMAR.md) keeps the finite return,
+reversible arithmetic, numerical flow, operator bridge, and classical RH in
+their correct evidence and theorem types. It also records the checked general
+relation-preservation theorem exposed by Diamond Eyes 255 and its exact
+applicability boundary here.
+
 ## Oriented Reciprocal Six-Port Law
 
 Let \(T\) advance through the ordered reduced residues
@@ -163,6 +169,7 @@ External software and data provenance are recorded in
 ## Record and citation
 
 - [Theorem and successor ledger](THEOREM-LEDGER.md)
+- [Exact semantic grammar](SEMANTIC-GRAMMAR.md)
 - [Technical mathematical record](TECHNICAL-RECORD.md)
 - [Mathematical lineage](REFERENCES.md)
 - [Release checklist](PUBLICATION-CHECKLIST.md)
