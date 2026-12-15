@@ -3,8 +3,12 @@
 Updated: 2026-12-15
 
 This ledger preserves what each checked result established before naming the
-question it exposed. A successor question may be harder without retroactively
+question it exposed. A successor question may be broader without retroactively
 changing the statement, status, or credit of its predecessor.
+
+The repository-wide claim types, result vocabulary, and the checked general
+relation-preservation theorem are recorded in
+[`SEMANTIC-GRAMMAR.md`](SEMANTIC-GRAMMAR.md).
 
 ## Closed in this repository
 
