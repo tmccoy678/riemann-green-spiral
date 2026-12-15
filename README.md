@@ -162,6 +162,7 @@ External software and data provenance are recorded in
 
 ## Record and citation
 
+- [Theorem and successor ledger](THEOREM-LEDGER.md)
 - [Technical mathematical record](TECHNICAL-RECORD.md)
 - [Mathematical lineage](REFERENCES.md)
 - [Release checklist](PUBLICATION-CHECKLIST.md)
