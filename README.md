@@ -12,6 +12,11 @@ their correct evidence and theorem types. It also records the checked general
 relation-preservation theorem exposed by Diamond Eyes 255 and its exact
 applicability boundary here.
 
+[`Less Than Epoch-Making`](https://github.com/tmccoy678/less-than-epoch-making)
+is cited as the shared public methodological foundation. This repository
+remains authoritative for the finite return, reversible arithmetic, measured
+branches, and its domain-specific bridge statements.
+
 ## Oriented Reciprocal Six-Port Law
 
 Let \(T\) advance through the ordered reduced residues
