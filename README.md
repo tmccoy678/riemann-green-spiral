@@ -164,6 +164,7 @@ External software and data provenance are recorded in
 
 - [Technical mathematical record](TECHNICAL-RECORD.md)
 - [Mathematical lineage](REFERENCES.md)
+- [Helix reciprocal-stacking bridge](HELIX-RECIPROCAL-STACKING.md)
 - [Release checklist](PUBLICATION-CHECKLIST.md)
 - Zenodo concept DOI: [`10.5281/zenodo.24413531`](https://doi.org/10.5281/zenodo.24413531)
 
