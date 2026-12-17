@@ -105,6 +105,10 @@ coordinates without smoothing.
 | Evanescence | MATLAB and COMSOL agree on one-sided decay, forward flow and diffusive Gaussian widening. | [`EVANESCENCE.md`](EVANESCENCE.md) |
 | Unforced Navier–Stokes | Smooth divergence-free Path 22 carrier, zero body forcing, strict energy decay, local concentration, weak return and ARM/x86 reproduction. | [`UNFORCED-NAVIER-STOKES.md`](UNFORCED-NAVIER-STOKES.md) |
 
+[`TOTILAS-BRIDGE.md`](TOTILAS-BRIDGE.md) records the separately typed
+computational descendant of finite ordered return, reversible frame change,
+and observer-relative carriage. It implies no RH or continuum result.
+
 ## Scope and literature position
 
 Here **Riemann** names Path 22 and its certified finite return. The classical
