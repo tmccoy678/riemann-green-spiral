@@ -1,4 +1,3 @@
-% Historical first renderer for the Blu Wet Body fluid-plane GIF.
 load wind
 speed = sqrt(u.^2 + v.^2 + w.^2);
 output = fullfile(fileparts(fileparts(mfilename('fullpath'))), ...
