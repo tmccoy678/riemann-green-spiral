@@ -56,6 +56,8 @@ The original discovery animation is retained as experimental provenance:
 
 ![Original Riemann Green Spiral discovery animation](artifacts/Blu_Wet_Body_Fluid_Planes.gif)
 
+[Historical first-render source](source/original_blu_export_fluid_gif.m)
+
 ## Ordered entry geometry
 
 The backward-traced measured-field edge, original `(80,20,6)` seed and declared
