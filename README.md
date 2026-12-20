@@ -168,6 +168,10 @@ External software and data provenance are recorded in
 - [Technical mathematical record](TECHNICAL-RECORD.md)
 - [Mathematical lineage](REFERENCES.md)
 - [Release checklist](PUBLICATION-CHECKLIST.md)
+- [Concordia](https://github.com/tmccoy678/concordia) — an independent checked
+  arithmetic companion for constructive reconstruction, unique prime-power
+  lifting, cyclic finite-field generation, and quadratic reciprocity; it does
+  not extend this repository's empirical Riemann claims.
 - Zenodo concept DOI: [`10.5281/zenodo.24413531`](https://doi.org/10.5281/zenodo.24413531)
 
 Directed and authored by Taylor Westfall-McCoy with AI-assisted implementation
