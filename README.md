@@ -90,6 +90,7 @@ coordinates without smoothing.
 | Null atlas | 19 finite-field zeros, including 9 spiral zeros, remain distinct from Path 22. | [`Riemann/Nulls.lean`](Riemann/Nulls.lean) |
 | Operator bridge | Critical-line/unit-circle arithmetic and a finite intertwining schema; the concrete arithmetic map is the open bridge theorem. | [`BRIDGE.md`](BRIDGE.md) |
 | Oriented reciprocal six-port law | Six reduced residues modulo 18, exact `4,2,4,2,4,2` closure, three `+2` crossings, root mirroring, `T⁶ = I`, `M² = I`, `MTM = T⁻¹`, and exact `57/14 ↔ 14/57` reciprocity. | [`Riemann/Mod18Boundary.lean`](Riemann/Mod18Boundary.lean) · [`Riemann/OrientedSixPort.lean`](Riemann/OrientedSixPort.lean) |
+| Finite arithmetic pedigree | Prime-power founder/exponent certificates at `25,49,121,125,169`, exact return-fiber locations, adjacent sieve-frontier boundaries, and preserved negative founder-recognition results. | [`Riemann/Pedigree.lean`](Riemann/Pedigree.lean) |
 | Maxwell realization | Source-free periodic field, measured focusing, caustic folds and convergent control tables. | [`PHOTON.md`](PHOTON.md) |
 | Evanescence | MATLAB and COMSOL agree on one-sided decay, forward flow and diffusive Gaussian widening. | [`EVANESCENCE.md`](EVANESCENCE.md) |
 | Unforced Navier–Stokes | Smooth divergence-free Path 22 carrier, zero body forcing, strict energy decay, local concentration, weak return and ARM/x86 reproduction. | [`UNFORCED-NAVIER-STOKES.md`](UNFORCED-NAVIER-STOKES.md) |
